@@ -44,7 +44,7 @@
 
 <h1 id="ko">하루칸 개인정보처리방침</h1>
 <p class="muted">
-  최종 수정일: 2026년 10월 29일 · 시행일: 2026년 10월 29일 (노래 30초 미리듣기 · 붙여넣기 추가 · 이전: 2026년 10월 28일)<br>
+  최종 수정일: 2026년 11월 6일 · 시행일: 2026년 11월 6일 (자동 백업 · 백업 저장 위치(폴더·구글 드라이브) · 화면 캡처 막기 추가 · 이전: 2026년 10월 29일)<br>
   앱 이름: 하루칸 · 패키지명: <code>app.harukan.diary</code> · 개발자: NeoMax
 </p>
 
@@ -231,6 +231,18 @@
   <li><strong>배경음악</strong>: 하루칸에 들어 있는 곡을 기기에서 재생하며, 어떤 정보도 보내지 않습니다.</li>
 </ul>
 
+<h3>3-11. 구글 드라이브 백업 (선택)</h3>
+<p>
+  이용자가 백업 저장 위치로 <strong>구글 드라이브</strong>를 고른 경우에만, 구글 계정으로 로그인해
+  백업 파일을 이용자의 드라이브에 있는 「Harukan」 폴더에 올립니다.
+</p>
+<ul>
+  <li>요청하는 권한은 <strong>drive.file</strong> 하나입니다. 하루칸이 만든 파일만 읽고 쓸 수 있고, 드라이브의 다른 파일은 볼 수 없습니다.</li>
+  <li>로그인과 계정 정보는 Google이 처리합니다. 하루칸은 이용자의 비밀번호를 받지 않으며, 개발자 서버는 없습니다.</li>
+  <li>올라가는 파일은 이용자가 정한 백업 암호로 암호화된 백업 파일뿐입니다. 일기 내용이 암호화되지 않은 채로 전송되는 일은 없습니다.</li>
+  <li>설정에서 언제든 연결을 끊을 수 있고, 끊어도 이미 올린 파일은 드라이브에 남습니다(이용자가 직접 지울 수 있습니다). Google의 처리는 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>을 따릅니다.</li>
+</ul>
+
 <h2>4. 앱이 요구하는 권한</h2>
 <table>
   <tr><th>권한</th><th>쓰이는 이유</th></tr>
@@ -262,14 +274,20 @@
   비밀번호 그 자체이기 때문에, 비밀번호를 잊으면 <strong>개발자를 포함해 누구도 내용을 복구할 수 없습니다.</strong>
   대신 앱은 초기화 전에 암호화된 상태 그대로 파일로 내보낼 수 있게 안내합니다.
 </div>
+<p>
+  <strong>화면 캡처 막기</strong>(설정 › 잠금)를 켜면 스크린샷·화면 녹화·최근 앱 미리보기에 일기가 보이지 않도록
+  기기의 보안 창 설정만 켭니다. 이 설정은 기기 안에서만 동작하며 어떤 정보도 수집하거나 보내지 않습니다.
+</p>
 
 <h2>6. 백업 파일</h2>
 <p>
   이용자는 앱 안에서 전체 데이터를 파일 하나로 내보낼 수 있습니다. 이 파일은
-  <strong>이용자가 직접 정한 백업 암호로 암호화</strong>되며, 이용자의 기기 문서 폴더에 저장됩니다.
+  <strong>이용자가 직접 정한 백업 암호로 암호화</strong>되며, 이용자가 고른 저장 위치에 저장됩니다.
 </p>
 <ul>
-  <li>백업 파일은 자동으로 어디에도 업로드되지 않습니다.</li>
+  <li><strong>자동 백업</strong>(설정 › 백업·복원)을 켜면 앱을 열 때 정한 주기(매일·매주)에 맞춰 같은 방식으로 암호화된 백업 파일을 만들어 둡니다. 최근 7개만 남기고 오래된 파일은 지웁니다. 자동 백업용 암호는 이 기기 안에만 저장됩니다.</li>
+  <li>저장 위치는 이용자가 고릅니다: 이 기기의 문서 폴더, 이용자가 직접 고른 폴더(기기·SD카드·폴더 고르기를 지원하는 클라우드 앱), 또는 구글 드라이브(3-11항). 고른 위치 밖으로는 올라가지 않습니다.</li>
+  <li>구글 드라이브를 고르지 않은 경우 백업 파일은 자동으로 어디에도 업로드되지 않습니다.</li>
   <li>이용자가 직접 다른 앱(클라우드 저장소, 메일 등)으로 보낸 경우, 그 이후의 처리는
       해당 서비스의 방침을 따릅니다.</li>
   <li>백업 암호를 잊으면 그 파일은 열 수 없습니다.</li>
@@ -313,7 +331,7 @@
 
 <h1 id="en">Harukan Privacy Policy</h1>
 <p class="muted">
-  Last updated: October 29, 2026 · Effective: October 29, 2026 (30-second song preview and paste added · previous: October 28, 2026)<br>
+  Last updated: November 6, 2026 · Effective: November 6, 2026 (auto backup, backup location (folder · Google Drive) and screen-capture blocking added · previous: October 29, 2026)<br>
   App: Harukan · Package: <code>app.harukan.diary</code> · Developer: NeoMax
 </p>
 
@@ -500,6 +518,18 @@
   <li><strong>Background music</strong>: tracks bundled with Harukan play on your device; nothing is sent.</li>
 </ul>
 
+<h3>3-11. Google Drive backup (optional)</h3>
+<p>
+  Only if you choose <strong>Google Drive</strong> as your backup location, Harukan signs in with your
+  Google account and uploads backup files to a “Harukan” folder in your Drive.
+</p>
+<ul>
+  <li>The only scope requested is <strong>drive.file</strong>: Harukan can read and write files it created, and cannot see your other Drive files.</li>
+  <li>Sign-in and account details are handled by Google. Harukan never receives your password, and the developer runs no server.</li>
+  <li>Only backup files encrypted with your backup password are uploaded. Your entries are never transmitted unencrypted.</li>
+  <li>You can disconnect at any time in Settings; files already uploaded stay in your Drive (you can delete them yourself). Google's handling is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
+</ul>
+
 <h2>4. Permissions</h2>
 <table>
   <tr><th>Permission</th><th>Why</th></tr>
@@ -530,15 +560,21 @@
   recover your content.</strong> Before erasing, the app offers to export your data in its still
   encrypted form.
 </div>
+<p>
+  <strong>Block screen capture</strong> (Settings › Lock) only turns on the device's secure-window setting so your
+  diary does not appear in screenshots, screen recordings or the recent-apps preview. It works entirely on the
+  device and collects or sends nothing.
+</p>
 
 <h2>6. Backup files</h2>
 <p>
   You can export all of your data to a single file from within the app. That file is
-  <strong>encrypted with a backup password you choose</strong> and saved to your device's
-  Documents folder.
+  <strong>encrypted with a backup password you choose</strong> and saved to the location you pick.
 </p>
 <ul>
-  <li>Backup files are never uploaded anywhere automatically.</li>
+  <li><strong>Auto backup</strong> (Settings › Backup &amp; Restore) creates backup files the same way, encrypted, on the schedule you choose (daily or weekly) when the app is opened. Only the latest 7 are kept; older ones are deleted. The auto-backup password is stored only on this device.</li>
+  <li>You choose the location: this device's Documents folder, a folder you pick (device, SD card or a cloud app that supports folder picking), or Google Drive (section 3-11). Nothing is uploaded beyond the location you chose.</li>
+  <li>Unless you choose Google Drive, backup files are never uploaded anywhere automatically.</li>
   <li>If you send one to another app (cloud storage, email, and so on), that service's policy
       applies from that point.</li>
   <li>If you forget the backup password, the file cannot be opened.</li>
