@@ -44,8 +44,8 @@
 
 <h1 id="ko">하루칸 개인정보처리방침</h1>
 <p class="muted">
-  최종 수정일: 2026년 12월 9일 · 시행일: 2026년 12월 9일 (워치 연결 — Wear OS 추가 · 이전: 2026년 11월 8일)<br>
-  앱 이름: 하루칸 · 패키지명: <code>app.harukan.diary</code> · 개발자: NeoMax
+  최종 수정일: 2026년 12월 11일 · 시행일: 2026년 12월 11일 (Windows PC 버전 3-14 추가 · 이전: 2026년 12월 9일)<br>
+  앱 이름: 하루칸 · 패키지명: <code>app.harukan.diary</code> · Windows PC 버전(Microsoft Store) · 개발자: NeoMax
 </p>
 
 <div class="box">
@@ -57,6 +57,7 @@
   <strong>익명 사용 통계</strong>(어떤 화면을 열었는지 등)를 분석 서비스 GameAnalytics 로 보냅니다(3-3항).
   이용자가 직접 <strong>의견 보내기</strong>를 누른 경우에만, 그 의견을 개발자에게 보냅니다(3-5항).
   이용자가 <strong>워치 연결</strong>을 켠 경우에만, 습관 · 할 일 등 일부 정보가 이용자 본인의 워치로 전달됩니다(3-13항).
+  <strong>Windows PC 버전</strong>에는 광고와 사용 통계가 없으며, PC 버전에만 해당하는 내용은 3-14항에 따로 적었습니다.
 </div>
 
 <h2>1. 개발자가 수집하는 개인정보</h2>
@@ -270,6 +271,19 @@
   <li>익명 사용 통계(3-3항)에는 연결 안내를 보았는지, 연결을 켰는지 · 껐는지, 워치에서 끝낸 할 일의 개수만 보내며, 습관 · 할 일의 이름이나 내용은 보내지 않습니다. 시계 앱 자체는 통계나 광고 정보를 보내지 않습니다.</li>
 </ul>
 
+<h3 id="pc">3-14. Windows PC 버전 (Microsoft Store)</h3>
+<p>
+  Windows PC 버전 하루칸에도 회원가입과 로그인이 없고, 일기 · 사진 · 일정은 이용자의 PC 안에만 저장됩니다.
+  아래는 PC 버전에서 폰 버전과 다른 점입니다.
+</p>
+<ul>
+  <li><strong>광고 · 통계 없음</strong>: PC 버전에는 광고(3-1항), Google Play 결제(3-2항), 익명 사용 통계(3-3항)가 없습니다. 날씨 · 지도 · 노래 검색 · 의견 보내기 · 음성 입력 · 걸음 수 · 워치 기능도 없습니다.</li>
+  <li><strong>저장 위치</strong>: 일기와 설정은 이 PC의 <code>%APPDATA%\Harukan</code> 폴더에 저장됩니다. 앱을 지워도 일기를 잃지 않도록 이 폴더는 남겨 두며, 완전히 지우려면 이 폴더를 직접 지우면 됩니다. 백업 파일은 이용자가 고른 폴더(기본: 내 문서)에 만들어집니다.</li>
+  <li><strong>구글 드라이브로 맞추기 (선택)</strong>: 이용자가 설정 &rsaquo; 동기화에서 켜고 구글 계정으로 로그인한 경우에만 동작합니다. 일기 · 사진 · 일정을 이용자가 정한 동기화 암호로 잠근 뒤, <strong>이용자 본인의 구글 드라이브</strong>에 하루칸이 만든 파일로만 올리고 받습니다(drive.file 권한 — 하루칸이 만든 파일 외의 드라이브 파일은 보거나 바꿀 수 없습니다). 개발자는 이 파일과 동기화 암호를 받거나 볼 수 없으며, 개발자의 서버를 거치지 않습니다. 구글 로그인 정보(갱신 토큰)는 Windows 의 사용자 계정 보호 기능(DPAPI)으로 잠가 PC 안에만 저장합니다. 끄면 로그인 정보를 지우고 구글에 연결 해제를 요청합니다.</li>
+  <li><strong>하루칸 플러스 코드 확인 (선택)</strong>: 이용자가 PC에 하루칸 플러스 혜택 코드를 넣은 경우에만, 그 코드와 PC에서 무작위로 만든 기기 번호(하드웨어 번호 · 이름 · 이메일과 연결되지 않습니다)를 개발자의 확인 서버(Supabase, 3-5항과 같은 곳)로 보내 코드가 유효한지 확인합니다. 서버에는 코드마다 기기 번호(최대 2대)와 확인 시각 · 결과 기록이 남습니다. 일기 · 사진 · 일정은 보내지 않습니다. 확인한 결과는 PC 안에 저장되어, 인터넷이 없어도 3일 동안은 그대로 쓸 수 있습니다.</li>
+  <li><strong>화면 캡처 막기 · 잠금</strong>: 폰 버전과 같이 앱 잠금과 화면 캡처 막기를 켤 수 있으며, 처리는 모두 PC 안에서 이루어집니다.</li>
+</ul>
+
 <h2>4. 앱이 요구하는 권한</h2>
 <table>
   <tr><th>권한</th><th>쓰이는 이유</th></tr>
@@ -360,8 +374,8 @@
 
 <h1 id="en">Harukan Privacy Policy</h1>
 <p class="muted">
-  Last updated: December 9, 2026 · Effective: December 9, 2026 (watch connection — Wear OS added · previous: November 8, 2026)<br>
-  App: Harukan · Package: <code>app.harukan.diary</code> · Developer: NeoMax
+  Last updated: December 11, 2026 · Effective: December 11, 2026 (Windows PC version, section 3-14, added · previous: December 9, 2026)<br>
+  App: Harukan · Package: <code>app.harukan.diary</code> · Windows PC version (Microsoft Store) · Developer: NeoMax
 </p>
 
 <div class="box">
@@ -374,6 +388,7 @@
   screens were opened) to the analytics service GameAnalytics (section 3-3). Only when you tap
   <strong>Send feedback</strong> yourself is that message sent to the developer (section 3-5).
   Only if you turn on the <strong>watch connection</strong> is some information, such as your habits and to-dos, sent to your own watch (section 3-13).
+  The <strong>Windows PC version</strong> has no ads and no usage statistics; details specific to the PC version are in section 3-14.
 </div>
 
 <h2>1. Information the developer collects</h2>
@@ -584,6 +599,19 @@
   <li><strong>How it is sent</strong>: through the watch connection feature of Google Play services. When your phone and watch are connected by Bluetooth the data goes directly; otherwise it may pass through Google's servers in end-to-end encrypted form. The developer cannot receive or see this information, and the developer runs no server.</li>
   <li><strong>Storage and deletion</strong>: the information is kept only inside the Harukan app on your watch. If you turn the connection off in Settings &rsaquo; Watch connection on your phone, sending stops and the information on the watch is erased. Uninstalling the app from the watch also erases it.</li>
   <li>Anonymous usage statistics (section 3-3) only record whether the connection notice was shown, whether you turned the connection on or off, and how many to-dos were completed from the watch — never the names or content of habits or to-dos. The watch app itself sends no statistics or advertising information.</li>
+</ul>
+
+<h3 id="pc-en">3-14. Windows PC version (Microsoft Store)</h3>
+<p>
+  The Windows PC version of Harukan also has no account or sign-in, and your entries, photos and plans are stored only on your PC.
+  Below is how the PC version differs from the phone version.
+</p>
+<ul>
+  <li><strong>No ads or statistics</strong>: the PC version has no ads (3-1), no Google Play Billing (3-2) and no anonymous usage statistics (3-3). It also has no weather, map, song search, send feedback, voice input, step count or watch features.</li>
+  <li><strong>Where data is stored</strong>: entries and settings are stored in the <code>%APPDATA%\Harukan</code> folder on your PC. So that uninstalling never loses your diary, this folder is kept when the app is removed; delete the folder yourself to erase everything. Backup files are created in the folder you choose (default: Documents).</li>
+  <li><strong>Sync with Google Drive (optional)</strong>: works only if you turn it on in Settings &rsaquo; Sync and sign in with your Google account. Your entries, photos and plans are locked with a sync password you choose and then uploaded to and downloaded from <strong>your own Google Drive</strong>, only as files Harukan created (drive.file scope — Harukan cannot see or change any other Drive files). The developer cannot receive or see these files or your sync password, and nothing passes through a developer server. Your Google sign-in (refresh token) is protected with Windows user data protection (DPAPI) and stored only on your PC. Turning sync off deletes it and asks Google to revoke access.</li>
+  <li><strong>Harukan Plus code check (optional)</strong>: only if you enter a Harukan Plus code on the PC, that code and a random device number created on the PC (not linked to hardware IDs, your name or email) are sent to the developer's verification server (Supabase, the same service as 3-5) to check that the code is valid. The server keeps, for each code, the device numbers (up to 2) and a record of check times and results. Entries, photos and plans are never sent. The result is stored on the PC, so it keeps working for 3 days without internet.</li>
+  <li><strong>Screen-capture blocking and app lock</strong>: as on the phone, you can turn on app lock and screen-capture blocking; all of this is handled on the PC.</li>
 </ul>
 
 <h2>4. Permissions</h2>
