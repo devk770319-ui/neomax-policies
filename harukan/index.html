@@ -44,7 +44,7 @@
 
 <h1 id="ko">하루칸 개인정보처리방침</h1>
 <p class="muted">
-  최종 수정일: 2026년 12월 12일 · 시행일: 2026년 12월 12일 (메모칸 혜택 3-15 추가 · 이전: 2026년 12월 11일)<br>
+  최종 수정일: 2026년 12월 15일 · 시행일: 2026년 12월 15일 (3-15 평생 이용권 환불 확인 · 남용 막기 추가 · 이전: 2026년 12월 12일)<br>
   앱 이름: 하루칸 · 패키지명: <code>app.harukan.diary</code> · Windows PC 버전(Microsoft Store) · 개발자: NeoMax
 </p>
 
@@ -58,7 +58,7 @@
   이용자가 직접 <strong>의견 보내기</strong>를 누른 경우에만, 그 의견을 개발자에게 보냅니다(3-5항).
   이용자가 <strong>워치 연결</strong>을 켠 경우에만, 습관 · 할 일 등 일부 정보가 이용자 본인의 워치로 전달됩니다(3-13항).
   <strong>Windows PC 버전</strong>에는 광고와 사용 통계가 없으며, PC 버전에만 해당하는 내용은 3-14항에 따로 적었습니다.
-  하루칸 플러스 · 체험 이용자가 <strong>메모칸 혜택</strong>을 누른 경우에만, 구매 확인에 필요한 정보를 개발자의 확인 서버로 보냅니다(3-15항).
+  하루칸 플러스 · 체험 이용자가 <strong>메모칸 혜택</strong>을 누른 경우, 그리고 평생 이용권 구매자의 환불 여부를 확인할 때, 구매 확인에 필요한 정보를 개발자의 확인 서버로 보냅니다(3-15항).
 </div>
 
 <h2>1. 개발자가 수집하는 개인정보</h2>
@@ -296,6 +296,8 @@
   <li>서버에 남는 것: 혜택 코드, 혜택 종류 · 끝나는 날, 구매 확인 번호, 하루칸 기기 번호, 그 코드를 쓴 메모칸 기기 번호(최대 2대), 확인한 시각과 결과.</li>
   <li><strong>일기 내용 · 사진 · 이름 · 이메일은 보내지 않습니다.</strong> 광고 · 분석 · 판매에 쓰지 않으며, 혜택 확인 말고는 쓰지 않습니다.</li>
   <li>보관: 혜택이 끝나거나(환불 · 해지 · 체험 끝) 이용자가 삭제를 요청하면, 1년 안에 지웁니다(10항 문의).</li>
+  <li><strong>평생 이용권 환불 확인</strong>(2026-12-15 추가): 평생 이용권을 산 이용자의 앱은 사흘에 한 번, 구매 상품 번호와 구매 확인 번호를 같은 서버로 보내 Google Play에 환불되었는지 묻습니다. 서버는 그 결과를 앱에 돌려줄 뿐 <strong>저장하지 않습니다</strong>. 환불이 확인된 경우에만 평생 이용권 기능이 꺼집니다.</li>
+  <li><strong>남용 막기</strong>(2026-12-15 추가): 코드를 한꺼번에 받아 가는 남용을 막으려고, 서버는 요청한 인터넷 주소(IP)를 <strong>그대로 저장하지 않고 되돌릴 수 없게 바꾼 값</strong>으로 하루 요청 횟수만 셉니다. 이 값은 이틀 뒤 지웁니다.</li>
 </ul>
 
 <h2>4. 앱이 요구하는 권한</h2>
@@ -388,7 +390,7 @@
 
 <h1 id="en">Harukan Privacy Policy</h1>
 <p class="muted">
-  Last updated: December 12, 2026 · Effective: December 12, 2026 (Memokan perk, section 3-15, added · previous: December 11, 2026)<br>
+  Last updated: December 15, 2026 · Effective: December 15, 2026 (section 3-15: lifetime refund check and abuse prevention added · previous: December 12, 2026)<br>
   App: Harukan · Package: <code>app.harukan.diary</code> · Windows PC version (Microsoft Store) · Developer: NeoMax
 </p>
 
@@ -403,7 +405,7 @@
   <strong>Send feedback</strong> yourself is that message sent to the developer (section 3-5).
   Only if you turn on the <strong>watch connection</strong> is some information, such as your habits and to-dos, sent to your own watch (section 3-13).
   The <strong>Windows PC version</strong> has no ads and no usage statistics; details specific to the PC version are in section 3-14.
-Only when a Harukan Plus or trial user taps <strong>Memokan perk</strong>, the information needed to verify the purchase is sent to the developer’s verification server (section 3-15).
+When a Harukan Plus or trial user taps <strong>Memokan perk</strong>, and when checking whether a lifetime purchase was refunded, the information needed to verify the purchase is sent to the developer’s verification server (section 3-15).
 </div>
 
 <h2>1. Information the developer collects</h2>
@@ -640,6 +642,8 @@ Only when a Harukan Plus or trial user taps <strong>Memokan perk</strong>, the i
   <li>What the server keeps: the perk code, perk type and end date, the purchase token, the Harukan device ID, the Memokan device IDs that used the code (up to 2), and the time and result of each check.</li>
   <li><strong>Diary text, photos, your name and email are never sent.</strong> This information is used only to verify the perk — not for ads, analytics or sale.</li>
   <li>Retention: deleted within 1 year after the perk ends (refund, cancellation or end of trial) or when you ask us to delete it (see section 10).</li>
+  <li><strong>Lifetime refund check</strong> (added December 15, 2026): if you bought the lifetime pass, the app sends the product ID and purchase token to the same server once every three days to ask Google Play whether it was refunded. The server only returns the result to the app and <strong>does not store it</strong>. Lifetime features are turned off only if a refund is confirmed.</li>
+  <li><strong>Abuse prevention</strong> (added December 15, 2026): to stop people from taking codes in bulk, the server counts daily requests using a <strong>one-way transformed value of the IP address, not the IP itself</strong>. These values are deleted after two days.</li>
 </ul>
 
 <h2>4. Permissions</h2>
